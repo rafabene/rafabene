@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Rafael Benevides' GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 263, Total Commits  : 17314, Total PRs: 855, Total Issues: 366, Contributed to (last year): 36</desc>
+        <desc id="descId">Total Stars Earned: 263, Total Commits  : 17298, Total PRs: 855, Total Issues: 366, Contributed to (last year): 36</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 13.811668533295112;
+        stroke-dashoffset: 13.811671400186064;
       }
     }
   
